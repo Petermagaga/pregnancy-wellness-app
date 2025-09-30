@@ -1,0 +1,22 @@
+# Python / Django
+*.pyc
+__pycache__/
+db.sqlite3
+.env
+
+# Django migrations (optional, if you don’t want them in repo)
+*/migrations/*.py
+!*/migrations/__init__.py
+
+# Flutter / Dart
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

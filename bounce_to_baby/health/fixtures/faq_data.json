@@ -1,0 +1,182 @@
+[
+  {
+    "model": "health.faq",
+    "pk": 1,
+    "fields": {
+      "question": "What are common symptoms during the first trimester?",
+      "answer": "You may experience nausea, fatigue, mood swings, and breast tenderness.",
+      "created_at": "2025-09-21T10:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 2,
+    "fields": {
+      "question": "What foods should I avoid during pregnancy?",
+      "answer": "Avoid raw fish, unpasteurized dairy, undercooked meat, and excessive caffeine.",
+      "created_at": "2025-09-21T11:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 3,
+    "fields": {
+      "question": "How often should I visit the clinic for checkups?",
+      "answer": "Typically once a month until week 28, twice a month until week 36, and weekly after that.",
+      "created_at": "2025-09-21T12:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 4,
+    "fields": {
+      "question": "Can I exercise during pregnancy?",
+      "answer": "Yes, light to moderate exercise like walking, swimming, and prenatal yoga is safe unless advised otherwise by your doctor.",
+      "created_at": "2025-09-21T13:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 5,
+    "fields": {
+      "question": "Is it safe to travel during pregnancy?",
+      "answer": "Yes, most women can travel safely until the third trimester, but consult your doctor before long trips.",
+      "created_at": "2025-09-21T14:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 6,
+    "fields": {
+      "question": "How much weight should I gain?",
+      "answer": "Most women gain between 11–16 kg depending on pre-pregnancy weight. Your doctor will guide you.",
+      "created_at": "2025-09-21T15:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 7,
+    "fields": {
+      "question": "Can I dye my hair while pregnant?",
+      "answer": "Occasional hair coloring is generally considered safe, especially after the first trimester.",
+      "created_at": "2025-09-21T16:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 8,
+    "fields": {
+      "question": "Do I need prenatal vitamins?",
+      "answer": "Yes, folic acid, iron, and other prenatal vitamins are important to support your baby’s development.",
+      "created_at": "2025-09-21T17:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 9,
+    "fields": {
+      "question": "What should I do if I experience bleeding?",
+      "answer": "Any bleeding during pregnancy should be reported to your healthcare provider immediately.",
+      "created_at": "2025-09-21T18:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 10,
+    "fields": {
+      "question": "Can I drink herbal tea?",
+      "answer": "Some herbal teas are safe, but others may trigger contractions. Always check with your doctor first.",
+      "created_at": "2025-09-21T19:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 11,
+    "fields": {
+      "question": "Is morning sickness normal?",
+      "answer": "Yes, it is very common in the first trimester. If it becomes severe, consult your doctor.",
+      "created_at": "2025-09-21T20:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 12,
+    "fields": {
+      "question": "Can I sleep on my back?",
+      "answer": "After 20 weeks, it’s best to sleep on your side to improve blood flow to your baby.",
+      "created_at": "2025-09-21T21:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 13,
+    "fields": {
+      "question": "Are vaccinations safe during pregnancy?",
+      "answer": "Some vaccines, like flu and Tdap, are recommended. Others should be avoided. Ask your provider.",
+      "created_at": "2025-09-21T22:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 14,
+    "fields": {
+      "question": "Can I eat spicy food?",
+      "answer": "Yes, but it may increase heartburn or indigestion. Listen to your body.",
+      "created_at": "2025-09-21T23:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 15,
+    "fields": {
+      "question": "Is it normal to feel tired all the time?",
+      "answer": "Yes, fatigue is common, especially in the first and third trimesters.",
+      "created_at": "2025-09-22T00:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 16,
+    "fields": {
+      "question": "Can I have sex during pregnancy?",
+      "answer": "Yes, unless your doctor advises against it due to complications like placenta previa or risk of preterm labor.",
+      "created_at": "2025-09-22T01:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 17,
+    "fields": {
+      "question": "What is a birth plan?",
+      "answer": "A document where you outline your preferences for labor, delivery, and postpartum care.",
+      "created_at": "2025-09-22T02:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 18,
+    "fields": {
+      "question": "Can I continue working?",
+      "answer": "Yes, most women can continue working until late pregnancy, depending on job type and health status.",
+      "created_at": "2025-09-22T03:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 19,
+    "fields": {
+      "question": "How do I know I am in labor?",
+      "answer": "Labor signs include regular contractions, water breaking, and lower back pain. Call your provider immediately.",
+      "created_at": "2025-09-22T04:00:00Z"
+    }
+  },
+  {
+    "model": "health.faq",
+    "pk": 20,
+    "fields": {
+      "question": "What should I pack for the hospital?",
+      "answer": "Bring essentials like clothes for you and baby, toiletries, important documents, and snacks.",
+      "created_at": "2025-09-22T05:00:00Z"
+    }
+  }
+]
